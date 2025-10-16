@@ -1,0 +1,3 @@
+ID;title;impact;criticality;supplier_businesspartner;priority;description;mitigatition_ID
+20466922-7d57-4e76-b14c-e53fd97dcb11;CFR non-compliance;10000;2;3270;;;
+20466922-7d57-4e76-b14c-e53fd97dcb12;SLA violation with possible termination cause;90000;3;2803;;;
